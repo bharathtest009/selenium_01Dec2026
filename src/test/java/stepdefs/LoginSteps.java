@@ -16,7 +16,7 @@ public class LoginSteps extends BaseClass {
 
     @When("user enters username and password")
     public void login() {
-        lp.login("Admin", "admin123");
+        lp.login("Admin", "admi123");
     }
 
     @Then("user should login successfully")
